@@ -17,12 +17,11 @@
 3. Run the Swagger generator.
     Be in the folder with your annotated API source code and run the swagger binary:
 
-    `./$GOPATH/bin/swagger -apiPackage="my_cool_api" -mainApiFile="my_cool_api/web/main.go" -basePath="http://127.0.0.1:3000"`
+    `./$GOPATH/bin/swagger -apiPackage="my_cool_api" -mainApiFile="my_cool_api/web/main.go"`
 
     Command line switches are:
     * **-apiPackage**  - package with API controllers implementation
     * **-mainApiFile** - main API file. We will look for "General API info" in this file. If the mainApiFile command-line switch is left blank, then main.go is assumed (in the location specified by apiPackage).
-    * **-basePath**     - Your API URL. Test requests will be sent to this URL
     * **-format**       - One of: go|swagger|asciidoc|markdown|confluence. Default is -format="go". See below.
     * **-output**       - Output specification. Default varies according to -format. See below.
     * **-controllerClass**  - Speed up parsing by specifying which receiver objects have the controller methods. The default is to search all methods. The argument can be a regular expression. For example, `-controllerClass="(Context|Controller)$"` means the receiver name must end in Context or Controller.
