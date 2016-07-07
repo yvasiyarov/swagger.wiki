@@ -18,6 +18,7 @@ They are all optional, although using at least **@APITitle** and **@APIDescripti
     // @TermsOfServiceUrl http://google.com/
     // @License BSD
     // @LicenseUrl http://opensource.org/licenses/BSD-2-Clause
+    // @BasePath http://host:port/api/
 
 <br>
 <br>
