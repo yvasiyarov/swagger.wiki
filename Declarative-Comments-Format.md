@@ -96,7 +96,7 @@ Let's discuss every line in detail:
 ### 4. Struct Tags
 ````
 type Actor struct {
-    Id            *string   `required json:"id"`
+    Id            *string   `required:"true" json:"id"`
     FirstName     *string   `json:"firstName,required" description:"The actor's first/middle name(s)"`
     LastName      *string   `json:"lastName,required" description:"The actor's last name (sorted by)"`
     HeadshotImage *string   `json:"-"`
@@ -104,7 +104,7 @@ type Actor struct {
     Contact       *Contact  `json:"contact,omitempty"`
 }
 ````
-* If a `required` struct tag is found, then the field is marked as required, e.g. `Id`, above.
+* If a `required:"true"` struct tag is found, then the field is marked as required, e.g. `Id`, above.
 * If `required` is found within a `json` struct tag, then the field is marked as required, e.g. `FirstName`, above.
 * If a `description` struct tag is found, then it provides the field's description, e.g. `FirstName`, above.
 * If `-` is found within a `json` struct tag, then the field is ignored (not documented), e.g. `HeadshotImage`, above.
