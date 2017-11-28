@@ -1,7 +1,7 @@
 ![alt text]( https://s3.amazonaws.com/tw-chat/attach/579528d6e2f2c2aebfe7f957e4572ca0/1.png  "Logo Title Text 1")
 
 
-####Generate Different Formats
+#### Generate Different Formats
 
 Please see quick start [here](https://github.com/yvasiyarov/swagger/wiki/Quick-Start-Guide)
 
